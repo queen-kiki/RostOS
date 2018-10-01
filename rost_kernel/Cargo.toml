@@ -1,0 +1,11 @@
+[package]
+name = "rust_kernel"
+version = "0.1.0"
+authors = ["Kira <19539142+queen-kiki@users.noreply.github.com>"]
+
+[dependencies]
+spin = "*"
+bootloader_precompiled = "0.3.0"
+
+[package.metadata.bootimage]
+default-target = "x86_64-rust_kernel.json"
