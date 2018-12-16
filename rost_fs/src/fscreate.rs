@@ -1,8 +1,8 @@
-use ::disk::block::Block;
-use ::disk::format;
-use ::disk::{Disk, DiskAddress};
-use ::node::*;
-use ::fs::*;
+use rost_fs::disk::block::Block;
+use rost_fs::disk::format;
+use rost_fs::disk::{Disk, DiskAddress};
+use rost_fs::node::*;
+use rost_fs::fs::*;
 
 use std::cell::UnsafeCell;
 use std::env;
@@ -12,7 +12,7 @@ use std::io::{self, Read, Write};
 use std::ops::Deref;
 use std::path::PathBuf;
 
-use walkdir::WalkDir;
+use rost_fs::walkdir::WalkDir;
 
 pub struct FileDisk {
     block_count: usize,
@@ -120,7 +120,7 @@ fn main() {
         }
     }
 
-    let blocks_used = rust_fs::disk::block::get_root_block(&file_disk).top_block.index().expect("no root block found (impossible error)");
+    let blocks_used = rost_fs::disk::block::get_root_block(&file_disk).top_block.index().expect("no root block found (impossible error)");
 
     println!("Used ~{}% of image.", blocks_used as f64 / file_disk.block_count as f64 * 100.);
 
