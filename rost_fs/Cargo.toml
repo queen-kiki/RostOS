@@ -1,5 +1,5 @@
 [package]
-name = "rust_fs"
+name = "rost_fs"
 version = "0.1.0"
 authors = ["Kira <19539142+queen-kiki@users.noreply.github.com>"]
 edition = "2018"
@@ -11,3 +11,10 @@ spin = "0.4"
 default-features = false
 version = "0.6"
 
+[lib]
+name = "rost_fs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fscreate"
+path = "src/fscreate.rs"
