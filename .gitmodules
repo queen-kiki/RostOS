@@ -4,9 +4,6 @@
 [submodule "rost_fs"]
 	path = rost_fs
 	url = https://github.com/queen-kiki/rost_fs
-[submodule "rost_bootloader"]
-	path = rost_bootloader
-	url = https://github.com/queen-kiki/rost_bootloader
 [submodule "rost_std"]
 	path = rost_std
 	url = https://github.com/queen-kiki/rost_std
