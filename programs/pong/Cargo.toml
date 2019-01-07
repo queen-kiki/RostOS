@@ -1,5 +1,5 @@
 [package]
-name = "sh"
+name = "pong"
 version = "0.1.0"
 authors = ["Kira <19539142+queen-kiki@users.noreply.github.com>"]
 edition = "2018"
